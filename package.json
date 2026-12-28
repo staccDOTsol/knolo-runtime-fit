@@ -1,0 +1,21 @@
+{
+  "name": "knolo-runtime-fit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node check.mjs",
+    "refresh": "node registry.mjs",
+    "build": "node build.mjs",
+    "fit": "node fit.mjs",
+    "why": "node check.mjs --why"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "semver": "7.7.3"
+  }
+}
