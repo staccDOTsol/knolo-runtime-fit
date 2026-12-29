@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Which Node runtime fits Knolo?
 
 The CLI's Node minimum can mislead an agent choosing a runtime for an adapter. This portable Knolo pack checks **12 exact workspace versions** against public npm records. It distinguishes a version that meets a declared range, one outside it, a missing declaration, and an unavailable release.
